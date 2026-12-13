@@ -7,7 +7,7 @@
  */
 'use strict';
 
-var CACHE_VERSION = 'piticko-v5';
+var CACHE_VERSION = 'piticko-v6';
 var ASSETS = [
   '/app/',
   '/app/app.css',

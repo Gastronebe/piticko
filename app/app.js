@@ -760,7 +760,15 @@
     // O aplikaci
     main.appendChild(settingsCard(t('settings.aboutTitle'),
       h('p', { class: 'disclaimer' }, t('app.disclaimer')),
-      h('p', null, h('a', { href: '/ochrana-soukromi' }, t('app.privacyLink')))));
+      h('div', { class: 'support-box' },
+        h('p', { class: 'support-text' }, t('settings.supportText')),
+        h('a', {
+          class: 'btn btn-primary btn-block',
+          href: 'https://www.revolut.me/webufo',
+          target: '_blank',
+          rel: 'noopener noreferrer'
+        }, t('settings.supportBtn'))),
+      h('p', { class: 'about-link' }, h('a', { href: '/ochrana-soukromi' }, t('app.privacyLink')))));
 
     // Smazat vše
     main.appendChild(settingsCard(t('settings.deleteAll'),

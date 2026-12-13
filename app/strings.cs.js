@@ -203,6 +203,8 @@
       storageOk: 'Záznamy jsou uložené jen v tomto zařízení.',
       storageWarn: 'Prohlížeč nepotvrdil trvalé uložení. Safari může data smazat po delší době, kdy aplikaci nepoužíváš. Doporučujeme pravidelný export.',
       aboutTitle: 'O aplikaci',
+      supportText: 'Pomáhá ti Pitíčko hlídat pitný režim? Aplikace je zdarma a bez reklam, ale pokud mi pošleš příspěvek na kávu, moc mě to potěší! ☕',
+      supportBtn: '☕ Podpořit přes Revolut',
       deleteAll: 'Smazat všechna data',
       deleteAllHelp: 'Smaže záznamy, limity i nastavení z tohoto zařízení.'
     },
